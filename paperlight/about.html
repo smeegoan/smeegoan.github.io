@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Paperlight - document and receipt scanner that works offline, with searchable PDFs, expense export and uploads to your own server.">
-    <meta name="keywords" content="document scanner, receipt scanner, pdf, ocr, expenses, nextcloud, owncloud, webdav, paperless-ngx, firefly iii">
+    <meta name="keywords" content="document scanner, receipt scanner, pdf scanner, ocr, microsoft lens alternative, office lens alternative, expenses, nextcloud, owncloud, webdav, paperless-ngx, firefly iii">
     <link rel="icon" type="image/png" href="icon.png">
     <link rel="apple-touch-icon" href="icon.png">
     <meta property="og:title" content="Paperlight">
@@ -170,6 +170,47 @@
             margin-top: 5px;
         }
         
+        .lens {
+            margin: 50px 0;
+        }
+
+        .lens h2 {
+            color: #2F5D8A;
+            font-size: 1.8em;
+            margin-bottom: 15px;
+        }
+
+        .lens p {
+            color: #555;
+            font-size: 1.05em;
+            margin-bottom: 15px;
+        }
+
+        .lens table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0 15px;
+            font-size: 1em;
+        }
+
+        .lens th,
+        .lens td {
+            text-align: left;
+            padding: 12px 14px;
+            border-bottom: 1px solid #e9ecef;
+            vertical-align: top;
+        }
+
+        .lens th {
+            color: #2F5D8A;
+            background: #f8f9fa;
+        }
+
+        .lens .note {
+            color: #999;
+            font-size: 0.9em;
+        }
+
         footer {
             text-align: center;
             margin-top: 50px;
@@ -224,7 +265,7 @@
     <div class="container">
         <header>
             <img src="icon.png" alt="Paperlight" class="logo-img">
-            <span class="badge">Coming Soon to Google Play</span>
+            <span class="badge">Free on Google Play</span>
             <h1>Paperlight</h1>
             <p class="subtitle">Document and receipt scanner that works offline</p>
         </header>
@@ -286,6 +327,25 @@
                 <p>English, German, Spanish, French, Portuguese (Brazil and Portugal), Turkish, Hindi, Chinese and Arabic.</p>
             </div>
         </div>
+
+        <section class="lens" id="microsoft-lens-alternative">
+            <h2>A Microsoft Lens alternative that keeps your scans on your phone</h2>
+            <p>Microsoft removed Lens from Google Play in February 2026 and now points people to the scanner in OneDrive. OneDrive saves scans to Microsoft's cloud rather than to your phone, and it needs a Microsoft account.</p>
+            <p>Paperlight covers what Lens users scanned most, without the account. It reads the text on your phone, keeps every scan in a library on the device, and only sends a file somewhere when you ask it to.</p>
+            <table>
+                <thead>
+                    <tr><th>What you used Lens for</th><th>In Paperlight</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Scan a page to PDF</td><td>Edge detection, cropping and filters, then a multi-page PDF.</td></tr>
+                    <tr><td>Copy text from a photo</td><td>Text recognition runs offline and is laid over each page, so the PDF is searchable in any reader.</td></tr>
+                    <tr><td>Keep scans on the phone</td><td>Every scan stays in the app's library, and you can save any PDF to a folder on the device from the share menu.</td></tr>
+                    <tr><td>Send scans to the cloud</td><td>Your choice of Nextcloud, ownCloud, any WebDAV server or Paperless-ngx, or email.</td></tr>
+                    <tr><td>Scan receipts</td><td>Merchant, date, total and tax read for you, with export to Excel or CSV.</td></tr>
+                </tbody>
+            </table>
+            <p class="note">Microsoft Lens and OneDrive are trademarks of Microsoft. Paperlight is an independent app and is not affiliated with Microsoft.</p>
+        </section>
 
         <div class="cta-section">
             <h2>Your Papers, Your Phone</h2>
